@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#183e36" />
+    <meta name="description" content="A simple, private calculator for everyday arithmetic. Add, subtract, multiply, and divide with clear decimal results." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Everyday — A little clarity for your numbers</title>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="wordmark" href="./" aria-label="Everyday calculator home"><span class="brand-icon" aria-hidden="true">=</span> everyday<span class="wordmark-dot">.</span></a>
+        <span class="header-note">SMALL TOOL. CLEAR ANSWERS.</span>
+      </header>
+      <main>
+        <section class="intro" aria-labelledby="page-title">
+          <p class="eyebrow"><span aria-hidden="true"></span> YOUR EVERYDAY CALCULATOR</p>
+          <h1 id="page-title">A little clarity<br />for your <em>numbers.</em></h1>
+          <p class="intro-copy">Quick checks, tricky decimals, everyday sums.<br class="desktop-break" /> Two numbers. One less thing to work out.</p>
+        </section>
+
+        <section class="calculator" aria-label="Arithmetic calculator">
+          <form id="calculator-form" novalidate>
+            <div class="panel-heading"><h2>Let’s work it out</h2><span class="step-label">01 / INPUT</span></div>
+            <p class="form-hint" id="number-hint">Use a decimal point. Up to 12 digits before and after it.</p>
+            <div class="field">
+              <label for="first">First number</label>
+              <input id="first" name="first" type="text" inputmode="decimal" maxlength="64" placeholder="e.g. 24.5" autocomplete="off" spellcheck="false" aria-describedby="number-hint first-error" />
+              <p class="field-error" id="first-error" hidden></p>
+            </div>
+            <div class="field operation-field">
+              <label for="operation">Operation</label>
+              <select id="operation" name="operation">
+                <option value="add">+ &nbsp; Add</option>
+                <option value="subtract">− &nbsp; Subtract</option>
+                <option value="multiply">× &nbsp; Multiply</option>
+                <option value="divide">÷ &nbsp; Divide</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="second">Second number</label>
+              <input id="second" name="second" type="text" inputmode="decimal" maxlength="64" placeholder="e.g. 3" autocomplete="off" spellcheck="false" aria-describedby="number-hint second-error" />
+              <p class="field-error" id="second-error" hidden></p>
+            </div>
+            <div class="actions">
+              <button class="calculate-button" type="submit">Calculate <span aria-hidden="true">↗</span></button>
+              <button class="clear-button" id="clear" type="button">Clear</button>
+            </div>
+            <p class="keyboard-hint"><kbd>Enter</kbd> to calculate from a number field</p>
+          </form>
+
+          <section class="result-panel" aria-labelledby="result-heading">
+            <div class="panel-heading"><h2 id="result-heading">Your result</h2><span class="step-label">02 / ANSWER</span></div>
+            <div class="result-space">
+              <div id="empty-result">
+                <div class="empty-symbol" aria-hidden="true">=</div>
+                <p class="empty-title">It all adds up here.</p>
+                <p class="empty-copy">Enter your numbers and choose an operation.<br />We’ll take care of the rest.</p>
+              </div>
+              <div id="success-result" hidden>
+                <p class="result-label">THE ANSWER IS</p>
+                <p id="expression" class="expression"></p>
+                <output id="result" class="result-value" for="first second operation" aria-live="off"></output>
+                <p class="success-note"><span aria-hidden="true">✓</span> Ready for your next step.</p>
+              </div>
+              <div id="error-result" hidden>
+                <div class="empty-symbol error-symbol" aria-hidden="true">!</div>
+                <p class="empty-title">Let’s check those numbers.</p>
+                <p class="empty-copy">Correct the highlighted field and try again.<br />Your entries are right where you left them.</p>
+              </div>
+            </div>
+            <div class="precision-note"><span aria-hidden="true">≈</span><p>Results are shown to 12 significant digits;<br class="desktop-break" /> rounding may apply.</p></div>
+          </section>
+        </section>
+        <div id="announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+        <div id="error-announcement" class="sr-only" role="alert" aria-atomic="true"></div>
+
+        <section class="details" aria-label="Calculator details">
+          <div><span class="detail-icon" aria-hidden="true">↗</span><p><strong>Just the essentials</strong><span>Add, subtract, multiply, divide.</span></p></div>
+          <div><span class="detail-icon" aria-hidden="true">◈</span><p><strong>Your numbers stay yours</strong><span>Calculated here, in your browser.</span></p></div>
+          <div><span class="detail-icon" aria-hidden="true">↺</span><p><strong>A fresh start, anytime</strong><span>Clear your inputs. Try something new.</span></p></div>
+        </section>
+      </main>
+      <footer><span>A little less mental math.</span><span>Made for the everyday.</span></footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

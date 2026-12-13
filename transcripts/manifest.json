@@ -1,0 +1,31 @@
+{
+  "format": "Public conversation records; not native unchanged exports",
+  "generated_at_utc": "2026-12-13T06:16:44.414570+00:00",
+  "native_export_or_reviewer_acceptance_pending": true,
+  "sessions": [
+    {
+      "file": "session-01.public.jsonl",
+      "source_kind": "codex",
+      "models": [
+        "gpt-6-astra"
+      ],
+      "records": 141,
+      "first_record_time": "2026-12-12T14:41:00.988Z",
+      "last_record_time": "2026-12-13T06:16:44.249Z",
+      "credential_redactions": 0,
+      "sha256": "cf97477c1a1092b9df9299abcee917507e516a37f8846d29144e50bc673003fd"
+    },
+    {
+      "file": "session-02.public.jsonl",
+      "source_kind": "claude",
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "records": 59,
+      "first_record_time": "2026-12-13T05:34:44.647Z",
+      "last_record_time": "2026-12-13T05:39:05.183Z",
+      "credential_redactions": 0,
+      "sha256": "b4da7cc280a79c3728ae66e66ad5396382d434896e92733b67ea01c9359b2ab3"
+    }
+  ]
+}
