@@ -20,6 +20,7 @@ Updated and reverified on 13 December 2026 in the assignment workspace. These ar
 | Cross-engine acceptance suite | PASS — 30 tests | 10 each in Chromium, Firefox, and WebKit; S-1–S-6, privacy, screenshots and reflow |
 | Node 22 compatibility | PASS | Type check, production build, and 77 unit tests with 100% core coverage on 22.24.0 |
 | Public repository access | PASS | Unauthenticated HTTPS download of the published README returned HTTP 200 |
+| Hosted GitHub Actions | PASS — Node 22 and 24 | Fresh installs, build, 77 unit tests/100% core coverage, and the 30-test browser suite in each matrix job |
 | Automated accessibility | PASS — no violations in selected WCAG A/AA rules | Empty, success, error states at 320 CSS pixels; not accessibility certification |
 | Dependency audit | PASS — zero known vulnerabilities reported | Runtime and development dependency graph at audit time |
 | Visual review | PASS | Inspected desktop 1440 px and mobile 375 px full-page result screenshots |
@@ -67,5 +68,9 @@ Follow the root README. Run `npm run test:unit`, `npm run test:coverage`, `npm r
 - Made screenshot outputs unique per test/project to prevent parallel engines overwriting each other's screenshots.
 - Expanded the Node engine range to match the installed Vitest dependency. Node 25 remains excluded because the dependency excludes it.
 - Clarified J-3 and the reason for one role; made acceptance criteria self-contained.
-- Added a read-only, commit-pinned GitHub Actions matrix template for Node 22/24 and all three browser engines. GitHub rejected upload to `.github/workflows/ci.yml` because the existing OAuth credential lacks `workflow` scope. The configuration is provided as `.github/ci-template.yml`; CI is not enabled and no hosted run is claimed.
+- Added and enabled a read-only, commit-pinned GitHub Actions matrix for Node 22/24 and all three browser engines. The CLI credential could not upload workflows; the already-connected GitHub integration successfully created `.github/workflows/ci.yml` without any account-permission change. Hosted execution is checked separately from local passes.
 - Refreshed Codex public records to include the previously omitted follow-up questions, and added Claude Code review records and model attribution. Raw internal reasoning records are excluded; an unchanged native export is not claimed.
+
+## Hosted CI evidence
+
+[Calculator checks — successful run](https://github.com/junaidaziz/knowledgecity-everyday-calculator/actions/runs/49076293368) completed on 13 December 2026 for commit `7fe67a3564a6b850cadf8e2f82cf3c5973d0cdad`. Both `verify (22)` and `verify (24)` succeeded on Ubuntu. The later delivery-document update does not change the tested application, test suite, dependencies, or workflow.

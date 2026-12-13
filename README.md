@@ -82,7 +82,7 @@ All **30 browser tests pass across Chromium, Firefox, and WebKit** (10 per engin
 
 Coverage gates apply to the four pure modules: validation, arithmetic, formatting, and state. DOM wiring is exercised by Playwright rather than included in that unit-coverage percentage. Browser tests generate screenshots in per-test folders under `test-results/`, avoiding cross-engine filename collisions; generated reports are excluded from the source package.
 
-The [GitHub Actions template](.github/ci-template.yml) is configured to run build, coverage, and all three browser engines on Node 22 and 24, using read-only repository permissions and commit-pinned actions. It is not active: GitHub rejected the workflow upload because the current OAuth credential lacks `workflow` scope. To enable it, use GitHub’s web editor or an appropriately authorized credential to place this file at `.github/workflows/ci.yml`. No hosted CI pass is claimed.
+The [GitHub Actions workflow](.github/workflows/ci.yml) runs build, coverage, and all three browser engines on Node 22 and 24, using read-only repository permissions and commit-pinned actions. It is enabled in the public repository, and [both Node 22 and 24 jobs passed](https://github.com/junaidaziz/knowledgecity-everyday-calculator/actions/runs/49076293368). See [verification results](docs/verification.md) for scope and limitations.
 
 ## AI use and authorship
 
