@@ -19,6 +19,7 @@ Updated and reverified on 13 December 2026 in the assignment workspace. These ar
 | Core coverage | PASS — 100% statements, branches, functions, lines | Four core modules only; DOM entry point excluded and tested through browser journeys |
 | Cross-engine acceptance suite | PASS — 30 tests | 10 each in Chromium, Firefox, and WebKit; S-1–S-6, privacy, screenshots and reflow |
 | Node 22 compatibility | PASS | Type check, production build, and 77 unit tests with 100% core coverage on 22.24.0 |
+| Public repository access | PASS | Unauthenticated HTTPS download of the published README returned HTTP 200 |
 | Automated accessibility | PASS — no violations in selected WCAG A/AA rules | Empty, success, error states at 320 CSS pixels; not accessibility certification |
 | Dependency audit | PASS — zero known vulnerabilities reported | Runtime and development dependency graph at audit time |
 | Visual review | PASS | Inspected desktop 1440 px and mobile 375 px full-page result screenshots |

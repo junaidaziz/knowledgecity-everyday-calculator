@@ -14,7 +14,7 @@
 - Attach the complete supported native conversation export, or obtain the HR contact's acceptance of the public-record extraction. See `../transcripts/README.md`.
 - Confirm when the original email arrived and its deadline timezone. The email allows three days from receipt; no receipt timestamp was provided here.
 - If not already done, acknowledge receipt and state the expected submission date/time.
-- Use the public source repository link below. Recheck it while signed out before sending.
+- Public access to the published README was checked without authentication (HTTP 200). Use the repository link below.
 - Record actual total effort, including applicant review, and replace the placeholders below.
 - Send to the HR contact from the original email. No email has been sent by the assistant.
 

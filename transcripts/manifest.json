@@ -1,6 +1,6 @@
 {
   "format": "Public conversation records; not native unchanged exports",
-  "generated_at_utc": "2026-12-13T06:16:44.414570+00:00",
+  "generated_at_utc": "2026-12-13T06:18:46.617180+00:00",
   "native_export_or_reviewer_acceptance_pending": true,
   "sessions": [
     {
@@ -9,11 +9,11 @@
       "models": [
         "gpt-6-astra"
       ],
-      "records": 141,
+      "records": 158,
       "first_record_time": "2026-12-12T14:41:00.988Z",
-      "last_record_time": "2026-12-13T06:16:44.249Z",
+      "last_record_time": "2026-12-13T06:18:46.363Z",
       "credential_redactions": 0,
-      "sha256": "cf97477c1a1092b9df9299abcee917507e516a37f8846d29144e50bc673003fd"
+      "sha256": "7741ba50aca45c9be62ca7aeabb60ab6f7c192b1e8a76c4f600052278210be86"
     },
     {
       "file": "session-02.public.jsonl",
